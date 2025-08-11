@@ -1,0 +1,210 @@
+/* Reset margins and paddings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Force font size */
+html {
+    font-size: 16px;
+}
+
+body {
+    font-size: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Frame */
+.frame {
+    display: flex;
+    flex-direction: column;
+    width: 860px;
+    height: 1852px;
+    background-color: #ffffff;
+    box-sizing: border-box;
+    padding: 0 55px;
+    align-items: center;
+    justify-content: flex-start;
+    position: relative;
+    margin: 0 auto;
+}
+
+/* Base spacer class */
+.spacer-rectangle {
+    width: 750px;
+    margin-left: 55px;
+    background-color: transparent;
+    flex-shrink: 0;
+}
+
+/* Height-specific spacer classes */
+.spacer-200 { height: 200px; }
+.spacer-30 { height: 30px; }
+.spacer-60 { height: 60px; }
+.spacer-110 { height: 110px; }
+
+/* Keyword section */
+.keyword {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    box-sizing: border-box;
+    padding: 0;
+    position: relative;
+    flex-shrink: 0;
+    margin: 0;
+}
+
+/* Dot letter components */
+.dot-letter {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    box-sizing: border-box;
+    padding: 0;
+    position: relative;
+    flex-shrink: 0;
+    margin: 0;
+}
+
+/* Dots */
+.dots {
+    position: relative;
+    flex-shrink: 0;
+    width: 15px;
+    height: 15px;
+    background-color: #ff6882;
+    border-radius: 50%;
+    margin: 10px;
+}
+
+/* Letter text */
+.letter-text {
+    font-family: 'Cafe24 Ssurround OTF', Bold, sans-serif;
+    font-size: 120px;
+    font-weight: bold;
+    line-height: 1;
+    font-style: normal;
+    position: relative;
+    flex-shrink: 0;
+    color: #ff6882;
+    text-align: center;
+    white-space: nowrap;
+    letter-spacing: -3.6px;
+    margin: 0;
+}
+
+.letter-text p {
+    display: block;
+    line-height: 148px;
+    white-space: pre;
+}
+
+/* Text sections */
+.text-section {
+    font-family: 'Pretendard', 'Arial', sans-serif;
+    line-height: 110px;
+    min-width: 100%;
+    font-style: normal;
+    position: relative;
+    flex-shrink: 0;
+    color: #191919;
+    font-size: 90px;
+    font-weight: 400;
+    text-align: center;
+    letter-spacing: -2.7px;
+    width: min-content;
+    margin: 0;
+    padding: 0;
+}
+
+.text-line {
+    display: block;
+    line-height: 110px;
+    margin: 0;
+    padding: 0;
+}
+
+/* Line */
+.line {
+    height: 151.5px;
+    position: relative;
+    flex-shrink: 0;
+    width: 0;
+    margin: 0;
+}
+
+.line-inner {
+    position: absolute;
+    bottom: 0;
+    left: -1.25px;
+    top: 0;
+    background-color: #cccccc;
+    width: 2.5px;
+}
+
+/* Main copy */
+.main-copy {
+    background-color: #feeba7;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    padding: 0;
+    position: relative;
+    flex-shrink: 0;
+    margin: 0;
+}
+
+.main-text {
+    font-family: 'Pretendard', 'Pretendard Bold', 'Arial Black', 'Helvetica Bold', sans-serif;
+    line-height: 175px;
+    font-style: normal;
+    position: relative;
+    flex-shrink: 0;
+    color: #191919;
+    font-size: 145px !important;
+    font-weight: 700 !important;
+    text-align: center;
+    white-space: nowrap;
+    letter-spacing: -4.35px;
+    margin: 0;
+    padding: 0;
+    min-height: 175px;
+}
+
+.main-text p {
+    display: block;
+    line-height: 175px;
+    white-space: pre;
+}
+
+/* Image container */
+.image-container {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 796px;
+    flex-shrink: 0;
+    width: 860px;
+}
+
+.main-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* All elements should maintain fixed size */
+.frame > * {
+    flex-shrink: 0;
+} 

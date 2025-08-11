@@ -1,0 +1,190 @@
+/* 전역 스타일 리셋 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Pretendard', sans-serif;
+    background-color: #ffffff;
+    color: #020100;
+    overflow-x: hidden;
+}
+
+/* 메인 프레임 컨테이너 */
+.frame {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 100vh;
+    width: 100%;
+    background-color: #ffffff;
+    padding: 0 55px;
+    box-sizing: border-box;
+}
+
+/* Spacer 요소들 */
+.spacer {
+    width: 100%;
+    background-color: transparent;
+    flex-shrink: 0;
+}
+
+.spacer-200 {
+    height: 200px;
+}
+
+.spacer-30 {
+    height: 30px;
+}
+
+.spacer-110 {
+    height: 110px;
+}
+
+/* 텍스트 컨테이너 공통 스타일 */
+.text-container {
+    width: 100%;
+    text-align: center;
+    flex-shrink: 0;
+    line-height: 1.2;
+}
+
+.text-container p {
+    margin: 0;
+    padding: 0;
+}
+
+/* 메인 텍스트 스타일 */
+.text-main {
+    font-family: 'Pretendard', sans-serif;
+    font-weight: 700;
+    font-size: 80px;
+    line-height: 100px;
+    color: #020100;
+    letter-spacing: -2.4px;
+    white-space: nowrap;
+}
+
+/* 하이라이트 텍스트 스타일 */
+.text-highlight {
+    font-family: 'Pretendard', sans-serif;
+    font-weight: 700;
+    font-size: 105px;
+    line-height: 132px;
+    color: #fe443b;
+    letter-spacing: -3.15px;
+    white-space: nowrap;
+    margin-bottom: -45px;
+    order: 2;
+}
+
+/* 서브 텍스트 스타일 */
+.text-sub {
+    font-family: 'Pretendard', sans-serif;
+    font-weight: 700;
+    font-size: 60px;
+    line-height: 87px;
+    color: #020100;
+    letter-spacing: -1.8px;
+    white-space: nowrap;
+}
+
+/* 라인 텍스트 컨테이너 (하이라이트 배경 포함) */
+.line-text {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    flex-shrink: 0;
+    padding-bottom: 45px;
+}
+
+/* 하이라이트 컨테이너 */
+.highlight-container {
+    position: relative;
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+/* 하이라이트 배경 */
+.highlight-bg {
+    position: absolute;
+    bottom: -45px;
+    left: 0;
+    right: 0;
+    height: 45px;
+    background-color: rgba(253, 69, 57, 0.15);
+}
+
+/* 이미지 컨테이너 공통 스타일 */
+.image-container {
+    width: 860px;
+    height: 860px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    flex-shrink: 0;
+}
+
+/* 이미지 1 */
+.image-1 {
+    background-image: url('images/concept_2/image_1.png');
+}
+
+/* 이미지 2 */
+.image-2 {
+    background-image: url('images/concept_2/image_2.png');
+}
+
+/* 동적 키워드 스타일 (필요시 사용) */
+.keyword {
+    display: inline-block;
+    position: relative;
+}
+
+.letter {
+    position: relative;
+    display: inline-block;
+}
+
+.dots {
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 4px;
+    height: 4px;
+    background-color: #fe443b;
+    border-radius: 50%;
+}
+
+/* 반응형 디자인 (선택사항) */
+@media (max-width: 768px) {
+    .frame {
+        padding: 0 20px;
+    }
+    
+    .text-main {
+        font-size: 40px;
+        line-height: 50px;
+    }
+    
+    .text-highlight {
+        font-size: 52px;
+        line-height: 66px;
+    }
+    
+    .text-sub {
+        font-size: 30px;
+        line-height: 43px;
+    }
+    
+    .image-container {
+        width: 100%;
+        height: 300px;
+    }
+}
